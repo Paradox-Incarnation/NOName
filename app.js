@@ -5,7 +5,7 @@
 (() => {
   "use strict";
 
-  const TARGET = "https://www.atelo.store/";   // ← the destination
+  const TARGET = "https://chat.whatsapp.com/IoUqXHPmrrc9OV5MKvelFe?s=cl&p=a&iam=2";   // ← the destination
   const AUTO_START_DELAY = 700;                // ms after load before the timer arms itself
 
   const $ = (id) => document.getElementById(id);
