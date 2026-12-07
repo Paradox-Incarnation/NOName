@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LINK-OPENER™ — One countdown. One destination.</title>
+<meta name="description" content="Count to zero. The link opens.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FF4D00'/%3E%3Cpath d='M8 22 L16 10 L24 22 Z' fill='%230C0A08'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="state-idle">
+
+  <!-- PRINT GRAIN -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="c-ring"></span></div>
+
+  <!-- WARNING GLOW -->
+  <div class="dread" aria-hidden="true"></div>
+
+  <!-- ZERO FLASH WIPE -->
+  <div class="flash" id="flash" aria-hidden="true"><span class="flash-word">GO<i>→</i></span></div>
+
+  <!-- STATUS LED (floating corner marker) -->
+  <span class="corner-led" id="led" aria-hidden="true"></span>
+
+  <!-- LEFT VERTICAL LABEL -->
+  <aside class="side-label" aria-hidden="true">
+    WHATSAPP LINK LAUNCHER · EDITION 001 · COUNT&nbsp;TO&nbsp;ZERO
+  </aside>
+
+  <!-- RIGHT PROGRESS RAIL -->
+  <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+  <!-- STAGE -->
+  <main class="stage">
+
+    <span class="reg reg-a" aria-hidden="true">+</span>
+    <span class="reg reg-b" aria-hidden="true">+</span>
+    <span class="reg reg-c" aria-hidden="true">+</span>
+
+    <span class="ghost-index" aria-hidden="true">001</span>
+
+    <div class="halftone" aria-hidden="true"></div>
+
+    <!-- GIANT STATE WORD -->
+    <h1 class="giant-word" aria-live="polite">
+      <em>//</em><span class="word" id="word">OPEN</span>
+    </h1>
+
+    <!-- THE COUNTDOWN AS OBJECT -->
+    <section class="counter" id="counter" aria-hidden="false">
+      <span class="counter-eyebrow" id="counterEyebrow">STANDBY //</span>
+      <div class="digits-wrap" id="digitsWrap">
+        <span class="digits-prefix">T–</span>
+        <span class="slot"><span class="reel" id="reel0"></span></span>
+        <span class="slot"><span class="reel" id="reel1"></span></span>
+        <span class="digits-suffix">SEC<i>.</i></span>
+      </div>
+      <span class="counter-foot">MEANWHILE, EVERYTHING ELSE CAN WAIT.</span>
+    </section>
+
+  </main>
+
+  <!-- RULER -->
+  <footer class="ruler" aria-hidden="true"><span class="ruler-cal">CAL.001 // 120PX = 1SEC</span></footer>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>ONE&nbsp;COUNTDOWN&nbsp;—&nbsp;ONE&nbsp;DESTINATION&nbsp;—&nbsp;COUNT&nbsp;TO&nbsp;ZERO&nbsp;—&nbsp;AUTO-DISPATCH&nbsp;—&nbsp;NO&nbsp;BUTTONS&nbsp;—&nbsp;NO&nbsp;MERCY&nbsp;—&nbsp;ONE&nbsp;COUNTDOWN&nbsp;—&nbsp;ONE&nbsp;DESTINATION&nbsp;—&nbsp;COUNT&nbsp;TO&nbsp;ZERO&nbsp;—&nbsp;AUTO-DISPATCH&nbsp;—&nbsp;NO&nbsp;BUTTONS&nbsp;—&nbsp;NO&nbsp;MERCY&nbsp;—&nbsp;</span>
+      <span>ONE&nbsp;COUNTDOWN&nbsp;—&nbsp;ONE&nbsp;DESTINATION&nbsp;—&nbsp;COUNT&nbsp;TO&nbsp;ZERO&nbsp;—&nbsp;AUTO-DISPATCH&nbsp;—&nbsp;NO&nbsp;BUTTONS&nbsp;—&nbsp;NO&nbsp;MERCY&nbsp;—&nbsp;ONE&nbsp;COUNTDOWN&nbsp;—&nbsp;ONE&nbsp;DESTINATION&nbsp;—&nbsp;COUNT&nbsp;TO&nbsp;ZERO&nbsp;—&nbsp;AUTO-DISPATCH&nbsp;—&nbsp;NO&nbsp;BUTTONS&nbsp;—&nbsp;NO&nbsp;MERCY&nbsp;—&nbsp;</span>
+    </div>
+  </div>
+
+  <span class="sr-only" id="live" aria-live="assertive"></span>
+  <noscript><p class="noscript">JAVASCRIPT REQUIRED — THE COUNTDOWN REFUSES TO RUN ON PAPER.</p></noscript>
+
+<script src="app.js"></script>
+</body>
+</html>
